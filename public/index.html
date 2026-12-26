@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Заявка №853933 - Кабинет покупателя</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="demo-bar" role="region" aria-label="Переключение этапов заявки для демонстрации">
+      <div class="container demo-bar-inner">
+        <span class="demo-bar-label">Демо-режим: переключение этапа заявки</span>
+        <div class="demo-buttons" id="demo-buttons" role="tablist" aria-label="Этапы заявки"></div>
+      </div>
+    </div>
+
+    <main class="container page-content">
+      <div id="app" aria-live="polite">
+        <div class="card state-message">Загружаем данные заявки...</div>
+      </div>
+    </main>
+
+    <footer class="container page-footer">
+      Прототип кабинета покупателя. Все реквизиты, цены и счёт учебные и не предназначены для реальных платежей.
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
